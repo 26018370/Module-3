@@ -9,9 +9,17 @@ To write a Python program that calculates the **sum of all elements** in a list.
 3. Print the result.
 
 ## 🧾 Program
+```
+l=[1,2,3,4,5,6,7,8,9]
+print(sum(l))
+```
 
-Add code here
+
 
 ## Output
+<img width="342" height="128" alt="Screenshot 2026-12-12 234438" src="https://github.com/user-attachments/assets/57e8d853-29b8-40aa-9922-6db404065f3f" />
+
+
 
 ## Result
+Successfully wrote a Python program that calculates the sum of all elements in a list.
